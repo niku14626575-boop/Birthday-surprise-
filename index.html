@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Love ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Pacifico', cursive;
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      color: white;
+      text-align: center;
+    }
+    section {
+      min-height: 100vh;
+      padding: 40px;
+    }
+    button {
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: #ff4b6e;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .heart {
+      font-size: 40px;
+      animation: beat 1s infinite;
+    }
+    @keyframes beat {
+      0%,100% {transform: scale(1);}
+      50% {transform: scale(1.3);}
+    }
+    img {
+      width: 200px;
+      border-radius: 15px;
+      margin: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<section id="page1">
+  <h1>Hi My Love ❤️</h1>
+  <p class="heart">💖</p>
+  <button onclick="goNext()">Click for your surprise 🎁</button>
+</section>
+
+<section id="page2" style="display:none;">
+  <h1>🎂 Happy Birthday, My Queen 👑</h1>
+  <p>
+    Today is special because **YOU** were born ❤️  
+    You are my smile, my peace, my everything.
+  </p>
+  <button onclick="goNext()">See Our Memories 📸</button>
+</section>
+
+<section id="page3" style="display:none;">
+  <h1>Our Beautiful Memories 💕</h1>
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+  <br><br>
+  <button onclick="goNext()">One Last Thing 💌</button>
+</section>
+
+<section id="page4" style="display:none;">
+  <h1>For You 💖</h1>
+  <p>
+    I may not be perfect, but my love for you is real.  
+    I promise to stand with you always ♾️  
+    I LOVE YOU ❤️
+  </p>
+  <h2>🎂🎉</h2>
+</section>
+
+<script>
+let page = 1;
+function goNext() {
+  document.getElementById("page"+page).style.display="none";
+  page++;
+  document.getElementById("page"+page).style.display="block";
+}
+</script>
+
+</body>
+</html>
